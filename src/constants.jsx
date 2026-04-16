@@ -10,7 +10,7 @@ export const SKILLS = [
   { name: "Tailwind CSS", level: 80, category: "Frontend" },
   { name: "Docker / K8s", level: 18, category: "DevOps" },
   { name: "GraphQL", level: 35, category: "API" },
-  { name: "AWS / GCP", level: 20, category: "Cloud" },
+  { name: "RAG & Web Scraping", level: 50, category: "Cloud" },
 ];
 
 export const PROJECTS = [
@@ -38,7 +38,7 @@ export const PROJECTS = [
     year: "2026",
     image: edzetechImg,
     links: {
-      demo: "#",
+      demo: "https://campusiq.pages.dev/",
       github: "https://github.com/mainkhalid/campusiq",
     },
   },
