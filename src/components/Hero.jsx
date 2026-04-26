@@ -61,7 +61,7 @@ const Hero = () => {
   useEffect(() => {
     if (!mounted) return;
     let current = 0;
-    const target = 8;
+    const target = 2;
     const interval = setInterval(() => {
       current += 1;
       setYearsCount(current);
@@ -145,14 +145,20 @@ const Hero = () => {
               </span>
               <div className="ruled-line" style={{ width: 32, flexShrink: 0 }} />
               <div className="flex gap-6">
-                {['GitHub', 'LinkedIn', 'X'].map(s => (
+                {[
+                  { label: 'GitHub',   href: 'https://github.com/mainkhalid' },
+                  { label: 'LinkedIn', href: 'https://linkedin.com/in/mainkhalid' },
+                  { label: 'X',        href: 'https://x.com/mainkhalid' },
+                ].map(({ label, href }) => (
                   <a
-                    key={s}
-                    href="#"
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="font-mono-custom text-ink-muted hover:text-accent transition-colors"
                     style={{ fontSize: 10, letterSpacing: '0.1em', textTransform: 'uppercase', textDecoration: 'none' }}
                   >
-                    {s}
+                    {label}
                   </a>
                 ))}
               </div>
@@ -216,7 +222,7 @@ const Hero = () => {
                 {yearsCount}+
               </p>
               <p className="font-mono-custom text-ink-faint" style={{ fontSize: 9, letterSpacing: '0.18em', textTransform: 'uppercase' }}>
-                Years
+                Yrs Active
               </p>
             </div>
 

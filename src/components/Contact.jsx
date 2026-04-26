@@ -155,7 +155,7 @@ const Contact = () => {
                     className="font-mono-custom text-ink-faint"
                     style={{ fontSize: 10, letterSpacing: '0.15em', textTransform: 'uppercase' }}
                   >
-                    Available for projects · Q1 2026
+                    Available for projects · Now
                   </span>
                 </div>
               </div>

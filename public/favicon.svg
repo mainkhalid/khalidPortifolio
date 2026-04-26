@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#070a0e"/>
+  <text
+    x="16" y="23"
+    font-family="Georgia, serif"
+    font-size="20"
+    font-weight="700"
+    text-anchor="middle"
+    fill="#00e5a0"
+  >C</text>
+  <!-- Accent dot -->
+  <circle cx="22" cy="10" r="3" fill="#00e5a0" opacity="0.9"/>
+</svg>

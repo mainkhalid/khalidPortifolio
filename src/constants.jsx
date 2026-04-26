@@ -1,6 +1,7 @@
 import jayesafarisImg from "./assets/jayesafaris.png";
 import edzetechImg from "./assets/campusiq-homepage.png";
 import socialgrowAi from "./assets/socialgrow-landing.png";
+import foundationImg from "./assets/foundation.png";
 
 export const SKILLS = [
   { name: "React / Next.js", level: 71, category: "Frontend" },
@@ -44,6 +45,20 @@ export const PROJECTS = [
   },
   {
     id: 3,
+    title: "Imani Foundation",
+    description:
+      "A full-featured nonprofit web platform for Imani Foundation — an organisation providing shelter, education, and care for vulnerable children in Kenya. Features a real-time updates feed, donation flow, events & gallery management, impact statistics dashboard, and a multi-language toggle. Built to drive community engagement and donor conversions.",
+    tags: ["React", "Tailwind CSS", "Cloudinary", "JavaScript"],
+    color: "#f97316",
+    year: "2025",
+    image: foundationImg,
+    links: {
+      demo: "https://foundation-org.pages.dev/",
+      github: "#",
+    },
+  },
+  {
+    id: 4,
     title: "socialGrow Ai",
     description:
       "An AI-powered social media management platform that enables automated content creation, scheduling, and multi-account management. Features include AI-generated captions, post optimization, analytics insights, and background job processing using Celery for handling scheduled tasks and scalable workloads.",

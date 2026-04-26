@@ -5,6 +5,9 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
+import GitHubHeatmap from './components/GitHubHeatmap';
+import SocialProof from './components/SocialProof';
+import TechStack from './components/TechStack';
 
 
 export function useInView(threshold = 0.15) {
@@ -202,7 +205,7 @@ function Background() {
 
     const animate = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      
+
       // Draw connections
       ctx.beginPath();
       ctx.lineWidth = 0.5;
@@ -246,6 +249,40 @@ function Background() {
       }} />
       <div className="grid-overlay" />
     </div>
+  );
+}
+
+/* ─────────────────────────────────────────
+   SCROLL PROGRESS BAR
+   (bonus: free quick-win from the audit)
+───────────────────────────────────────── */
+function ScrollProgress() {
+  const [progress, setProgress] = useState(0);
+
+  useEffect(() => {
+    const h = () => {
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      setProgress(total > 0 ? (window.scrollY / total) * 100 : 0);
+    };
+    window.addEventListener('scroll', h, { passive: true });
+    return () => window.removeEventListener('scroll', h);
+  }, []);
+
+  return (
+    <div
+      style={{
+        position: 'fixed',
+        top: 0,
+        left: 0,
+        height: 2,
+        width: `${progress}%`,
+        background: 'linear-gradient(90deg, var(--accent), #60efff)',
+        zIndex: 10000,
+        transition: 'width 0.1s linear',
+        pointerEvents: 'none',
+        boxShadow: '0 0 8px rgba(0,229,160,0.5)',
+      }}
+    />
   );
 }
 
@@ -308,6 +345,7 @@ function Footer() {
 const App = () => {
   return (
     <div className="relative">
+      <ScrollProgress />
       <Cursor />
       <Background />
 
@@ -318,7 +356,10 @@ const App = () => {
           <Skills />
           <Projects />
           <Experience />
+          <GitHubHeatmap />
+          <SocialProof />
           <Contact />
+          <TechStack />
         </main>
         <Footer />
       </div>
